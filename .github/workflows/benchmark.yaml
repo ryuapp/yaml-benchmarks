@@ -1,0 +1,34 @@
+name: Update benchmark chart
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: benchmark-chart
+  cancel-in-progress: false
+
+jobs:
+  benchmark:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: oven-sh/setup-bun@v2.2.0
+        with:
+          bun-version: "1.4.5"
+      - run: bun install --frozen-lockfile
+      - run: bun run chart
+      - uses: peter-evans/create-pull-request@v8.1.3
+        with:
+          branch: benchmarks/update-chart
+          base: main
+          add-paths: benchmark.svg
+          commit-message: "chore: update YAML benchmark chart"
+          title: Update benchmarks
+          body: ""

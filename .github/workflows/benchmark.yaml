@@ -28,7 +28,8 @@ jobs:
         with:
           branch: benchmarks/update-chart
           base: main
+          sign-commits: true
           add-paths: benchmark.svg
-          commit-message: "chore: update YAML benchmark chart"
+          commit-message: Update benchmarks
           title: Update benchmarks
           body: ""

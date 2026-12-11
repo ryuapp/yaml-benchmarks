@@ -13,32 +13,32 @@
   <title>Mean YAML parse time relative to the fastest parser</title>
   <g transform="translate(270 0)">
     <text x="-13" y="21" text-anchor="end">wasm-yaml <tspan class="detail">0.0.1 (reused)</tspan></text>
-    <rect width="81" height="30" rx="4" fill="#654ff0"/>
-    <text x="72" y="20" text-anchor="end" font-size="14" fill="#fff"></text>
-    <text x="91" y="21">93.25 ms</text>
+    <rect width="67" height="30" rx="4" fill="#654ff0"/>
+    <text x="58" y="20" text-anchor="end" font-size="14" fill="#fff"></text>
+    <text x="77" y="21">94.97 ms</text>
   </g>
   <g transform="translate(270 40)">
     <text x="-13" y="21" text-anchor="end">wasm-yaml <tspan class="detail">0.0.1 (new per parse)</tspan></text>
     <rect width="82" height="30" rx="4" fill="#4934be"/>
-    <text x="73" y="20" text-anchor="end" font-size="14" fill="#fff">1.01×</text>
-    <text x="92" y="21">94.45 ms</text>
+    <text x="73" y="20" text-anchor="end" font-size="14" fill="#fff">1.22×</text>
+    <text x="92" y="21">115.40 ms</text>
   </g>
   <g transform="translate(270 80)">
     <text x="-13" y="21" text-anchor="end">Bun.YAML <tspan class="detail">1.4.5</tspan></text>
-    <rect width="135" height="30" rx="4" fill="#cbd3de"/>
-    <text x="126" y="20" text-anchor="end" font-size="14" fill="#192535">1.67×</text>
-    <text x="145" y="21">155.29 ms</text>
+    <rect width="123" height="30" rx="4" fill="#cbd3de"/>
+    <text x="114" y="20" text-anchor="end" font-size="14" fill="#192535">1.83×</text>
+    <text x="133" y="21">173.57 ms</text>
   </g>
   <g transform="translate(270 120)">
     <text x="-13" y="21" text-anchor="end">js-yaml <tspan class="detail">5.6.0</tspan></text>
-    <rect width="202" height="30" rx="4" fill="#cbd3de"/>
-    <text x="193" y="20" text-anchor="end" font-size="14" fill="#192535">2.48×</text>
-    <text x="212" y="21">231.22 ms</text>
+    <rect width="185" height="30" rx="4" fill="#cbd3de"/>
+    <text x="176" y="20" text-anchor="end" font-size="14" fill="#192535">2.74×</text>
+    <text x="195" y="21">260.57 ms</text>
   </g>
   <g transform="translate(270 160)">
     <text x="-13" y="21" text-anchor="end">yaml <tspan class="detail">3.0.0-2</tspan></text>
     <rect width="504" height="30" rx="4" fill="#cbd3de"/>
-    <text x="495" y="20" text-anchor="end" font-size="14" fill="#192535">6.19×</text>
-    <text x="514" y="21">577.65 ms</text>
+    <text x="495" y="20" text-anchor="end" font-size="14" fill="#192535">7.48×</text>
+    <text x="514" y="21">709.92 ms</text>
   </g>
 </svg>
